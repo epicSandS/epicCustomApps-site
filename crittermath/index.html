@@ -31,6 +31,7 @@
   .btn{display:inline-block; background:var(--green); color:#fff !important; padding:11px 20px; border-radius:10px; font-weight:600; margin-top:8px;}
   .btn:hover{background:var(--green-dark); text-decoration:none}
   ul,ol{padding-left:22px; margin:8px 0} li{margin:4px 0}
+  ol.steps{list-style:none; padding-left:0}
   .kbd{font-weight:600; color:var(--green-dark)}
   .back{display:inline-block; margin-top:22px; font-size:15px; font-weight:600; color:var(--green-dark)}
   .back:hover{text-decoration:underline}
@@ -80,13 +81,18 @@
     <h2>Join the beta</h2>
     <p>Critters Crunching Numbers is in testing through Apple's <strong>TestFlight</strong>.
        It needs an <strong>iPhone or iPad</strong> with iOS 17 or later.</p>
-    <ol>
-      <li>Install <a href="https://apps.apple.com/app/testflight/id899247664">TestFlight</a> from the App Store.</li>
-      <li>On that iPhone or iPad, tap the beta link below, then tap <span class="kbd">Accept</span> and <span class="kbd">Install</span>.</li>
+    <p>To install it on your iPhone or iPad:</p>
+    <ol class="steps">
+      <li><strong>Step 1</strong> – Tap the button below. If you already have TestFlight
+          installed on your device, you will skip directly to step 3.</li>
+      <li><strong>Step 2</strong> – Get TestFlight – Tap <span class="kbd">View in App Store</span>.
+          Then follow the prompts to install TestFlight and open it on your device.</li>
+      <li><strong>Step 3</strong> – Follow the prompts to install Critters Crunching Numbers.
+          If you don't see it, tap the button below again, and then follow the prompts to
+          install Critters Crunching Numbers.</li>
     </ol>
-    <!-- TESTFLIGHT LINK: replace this paragraph with
-         <a class="btn" href="https://testflight.apple.com/join/XXXXXXXX">Join the TestFlight beta</a> -->
-    <p><strong>The public beta link is coming soon.</strong></p>
+    <a class="btn" href="https://testflight.apple.com/join/nUjgTJrc">Join the TestFlight beta</a>
+    <p><strong>Critters Crunching Numbers is free, and it will stay free when it's in the App Store.</strong></p>
   </div>
 
   <h2>For beta testers: sending feedback</h2>
